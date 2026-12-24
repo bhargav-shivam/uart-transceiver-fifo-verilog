@@ -16,3 +16,5 @@ Verified using **Icarus Verilog** and **GTKWave** via a self-checking loopback t
 iverilog -o uart_sim rtl/baud_gen.v rtl/sync_fifo.v rtl/uart_tx.v rtl/uart_rx.v rtl/uart_top.v tb/tb_uart_top.v
 vvp uart_sim
 gtkwave uart_tb.vcd
+## Simulation Waveform
+![UART Loopback Simulation Waveform](waveform.png)
