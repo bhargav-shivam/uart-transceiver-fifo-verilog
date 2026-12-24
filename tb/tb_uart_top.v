@@ -91,6 +91,7 @@ module tb_uart_top;
             rd_uart <= 1'b1;
             @(posedge clk);
             rd_uart <= 1'b0;
+            @(posedge clk);
         end
 
         inject_err = 1'b1;
